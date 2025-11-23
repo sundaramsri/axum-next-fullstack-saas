@@ -1,0 +1,10 @@
+name = "axum-next-fullstack-saas"
+[deploy]
+include = [
+    "dist/*",
+]
+
+[build]
+assets = [
+    "dist/*",
+]
